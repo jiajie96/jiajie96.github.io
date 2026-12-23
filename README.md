@@ -1,6 +1,6 @@
 # Jiajie Fan
 
-Founding Engineer at **Kyrall**, building AI-powered 3D CAD generation systems. PhD in Advanced Computer Science from **Leiden University**, sponsored by **BMW AG**.
+Senior AI Engineer at **BMW Group**, domain expert for AI-driven engineering design generation. Previously Founding Engineer at **Kyrall**. PhD in Advanced Computer Science from **Leiden University**, sponsored by **BMW AG** ([dissertation](https://hdl.handle.net/1887/4298630)).
 
 ## Research
 
@@ -18,6 +18,6 @@ My research focuses on deep generative models for engineering design -- bridging
 ## Links
 
 - Email: jiajie.jf@gmail.com
-- GitHub: [jiajie96](https://github.com/jiajie96) (PhD research repos) | [JiajieAI](https://github.com/JiajieAI) (Kyrall work)
+- GitHub: [jiajie96](https://github.com/jiajie96)
 - [LinkedIn](https://linkedin.com/in/jiajiefan)
 - [Google Scholar](https://scholar.google.com/citations?user=wph9BlIAAAAJ&hl=en)
