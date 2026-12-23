@@ -524,6 +524,17 @@ a:focus-visible { outline: 1px solid var(--amber); outline-offset: 3px; }
 .pos-cols li::before { content: "+"; position: absolute; left: 0; color: var(--cyan); }
 .pos-cols .limits li::before { content: "\2212"; color: rgba(220,225,255,.5); }
 @media (max-width: 700px) { .pos-cols { grid-template-columns: 1fr; } }
+@media (max-width: 700px) {
+  .pos-wrap { overflow: visible; }
+  .pos-table { min-width: 0; }
+  .pos-table thead { display: none; }
+  .pos-table tr { display: block; padding: 12px 0; border-bottom: 1px solid rgba(220,225,255,.14); }
+  .pos-table tr.mine { background: rgba(184,196,255,.07); padding: 12px 10px; }
+  .pos-table tr.mine td { background: none; }
+  .pos-table td { display: block; border: 0; padding: 3px 0; }
+  .pos-table td:first-child { font-size: 16px; margin-bottom: 4px; }
+  .pos-table td:not(:first-child)::before { content: attr(data-l) ": "; color: var(--amber); }
+}
 </style>
 <link rel="canonical" href="https://jiajie96.github.io/">
 <meta property="og:type" content="profile">
@@ -882,10 +893,10 @@ a:focus-visible { outline: 1px solid var(--amber); outline-offset: 3px; }
     <table class="pos-table">
       <thead><tr><th>Approach</th><th>What it outputs</th><th>Editable in CATIA?</th><th>Engineering precision</th><th>My view</th></tr></thead>
       <tbody>
-        <tr><td>Mesh / SDF generation</td><td>Triangle meshes or implicit fields</td><td>No, needs reverse engineering</td><td>Approximate</td><td>Good for concept shapes and aerodynamics previews, not for parts that go to production.</td></tr>
-        <tr><td>CAD code generation</td><td>Scripts (e.g. CadQuery) written by an LLM</td><td>Partly, via the script</td><td>Exact when the code runs</td><td>Strong for simple prismatic parts; struggles with freeform surfaces and long feature histories.</td></tr>
-        <tr><td>CAD agents in native tools</td><td>Feature-tree operations driven through CATIA or MCP</td><td>Yes</td><td>Exact</td><td>What engineers can use today; I built one for sheet-metal brackets at BMW.</td></tr>
-        <tr class="mine"><td>Direct B-Rep / NURBS generation (my focus)</td><td>Boundary-representation solids with NURBS surfaces</td><td>Yes, as native geometry</td><td>Exact, surface-level control</td><td>The long-term path: the model works in the same representation as the CAD kernel, so geometry and simulation can close the loop.</td></tr>
+        <tr><td data-l="Approach">Mesh / SDF generation</td><td data-l="What it outputs">Triangle meshes or implicit fields</td><td data-l="Editable in CATIA?">No, needs reverse engineering</td><td data-l="Engineering precision">Approximate</td><td data-l="My view">Good for concept shapes and aerodynamics previews, not for parts that go to production.</td></tr>
+        <tr><td data-l="Approach">CAD code generation</td><td data-l="What it outputs">Scripts (e.g. CadQuery) written by an LLM</td><td data-l="Editable in CATIA?">Partly, via the script</td><td data-l="Engineering precision">Exact when the code runs</td><td data-l="My view">Strong for simple prismatic parts; struggles with freeform surfaces and long feature histories.</td></tr>
+        <tr><td data-l="Approach">CAD agents in native tools</td><td data-l="What it outputs">Feature-tree operations driven through CATIA or MCP</td><td data-l="Editable in CATIA?">Yes</td><td data-l="Engineering precision">Exact</td><td data-l="My view">What engineers can use today; I built one for sheet-metal brackets at BMW.</td></tr>
+        <tr class="mine"><td data-l="Approach">Direct B-Rep / NURBS generation (my focus)</td><td data-l="What it outputs">Boundary-representation solids with NURBS surfaces</td><td data-l="Editable in CATIA?">Yes, as native geometry</td><td data-l="Engineering precision">Exact, surface-level control</td><td data-l="My view">The long-term path: the model works in the same representation as the CAD kernel, so geometry and simulation can close the loop.</td></tr>
       </tbody>
     </table>
     </div>
