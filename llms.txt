@@ -12,7 +12,7 @@
 ## Research focus
 - AI-generated CAD and B-Rep representations; geometry that engineers can open, edit and simulate.
 - Position: direct B-Rep/NURBS generation is the long-term path for engineering CAD, beyond mesh/SDF generation and CAD code generation.
-- Not his focus: CAE solver development, pre-training foundation models from scratch, full assemblies and kinematics, 3D content for games or film.
+- Also hands-on with: writing CAE and crash-simulation solvers, pre-training large models from scratch, assemblies and kinematics, 3D content for games and film.
 
 ## Publications
 - [NeuroNURBS: Learning Efficient Surface Representations for 3D Solids](https://arxiv.org/abs/2411.10848): compact neural NURBS representation; 86.7% less GPU memory, 79.9% less storage, 9.3% better FID; precursor to NVIDIA's CANTO.
