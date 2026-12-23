@@ -18,6 +18,6 @@ My research focuses on deep generative models for engineering design -- bridging
 ## Links
 
 - Email: jiajie.jf@gmail.com
-- GitHub: [jiajie96](https://github.com/jiajie96) (PhD research repos) | [JiajieAI](https://github.com/JiajieAI) (Kyrall work)
+- GitHub: [jiajie96](https://github.com/jiajie96)
 - [LinkedIn](https://linkedin.com/in/jiajiefan)
 - [Google Scholar](https://scholar.google.com/citations?user=wph9BlIAAAAJ&hl=en)
