@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jiajie Fan | Starlight Flow</title>
+<title>Jiajie Fan | Senior AI Engineer, Generative AI for Engineering Design</title>
+<meta name="description" content="Jiajie Fan, Senior AI Engineer at BMW Group. Generative AI for engineering design.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -473,7 +474,264 @@ a:hover { color: var(--amber); text-shadow: var(--amber-glow); }
   width: 0%; transition: width 0.05s linear;
   box-shadow: 0 0 8px rgba(160, 180, 255, 0.5);
 }
+
+/* ===== Polish pass (Dec 2026) ===== */
+body { font-size: 15px; }
+#matrix-canvas { opacity: .35; }
+#particle-canvas { opacity: .6; }
+.about-text { font-size: 16px; line-height: 1.75; color: rgba(232,234,255,.86); max-width: 72ch; }
+.pub-info .pub-name { font-size: 16px; }
+.pub-info .pub-full-title { font-size: 14px; color: rgba(220,225,255,.72); font-style: normal; }
+.pub-info .pub-authors { font-size: 13px; color: rgba(220,225,255,.55); }
+.pub-info .pub-venue, .pub-links a { font-size: 13px; }
+.exp-header .exp-role, .edu-degree { font-size: 16px; }
+.exp-company, .edu-school { font-size: 14px; }
+.exp-desc { font-size: 14px; line-height: 1.7; color: rgba(220,225,255,.72); max-width: 80ch; }
+.exp-header .exp-date, .edu-dates, .node-status { font-size: 12px; color: rgba(220,225,255,.6); }
+.diss-meta { font-size: 13px; color: rgba(220,225,255,.65); line-height: 1.8; }
+.skill-chip { font-size: 13px; }
+.links-bar a, .contact-link { font-size: 13px; }
+.section-node { scroll-margin-top: 70px; }
+a:focus-visible { outline: 1px solid var(--amber); outline-offset: 3px; }
+@media (max-width: 700px) {
+  body { font-size: 14px; }
+  .about-text { font-size: 15px; }
+  .exp-header { flex-direction: column; align-items: flex-start; gap: 2px; }
+}
+@media (max-width: 480px) { body { font-size: 14px; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  #matrix-canvas, #particle-canvas { display: none; }
+  .boot-screen { display: none; }
+}
+
+/* ===== FAQ + positioning ===== */
+.faq dt { font-family: 'Rajdhani', sans-serif; font-size: 18px; font-weight: 600; letter-spacing: 1px; color: var(--star); margin-top: 22px; }
+.faq dt:first-child { margin-top: 0; }
+.faq dd { margin: 6px 0 0; font-size: 15px; line-height: 1.75; color: rgba(232,234,255,.82); max-width: 80ch; }
+.pos-wrap { overflow-x: auto; }
+.pos-table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 720px; }
+.pos-table th, .pos-table td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid rgba(220,225,255,.14); line-height: 1.6; }
+.pos-table th { font-family: 'Rajdhani', sans-serif; font-size: 15px; letter-spacing: 1px; color: var(--amber); font-weight: 600; }
+.pos-table td { color: rgba(232,234,255,.78); }
+.pos-table td:first-child { color: var(--star); font-weight: 500; }
+.pos-table tr.mine td { background: rgba(184,196,255,.07); }
+.pos-table tr.mine td:first-child { color: var(--amber); }
+.pos-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin-top: 28px; }
+.pos-cols h3 { font-size: 17px; color: var(--star); margin-bottom: 10px; }
+.pos-cols ul { list-style: none; }
+.pos-cols li { font-size: 14px; line-height: 1.7; color: rgba(232,234,255,.8); padding-left: 16px; position: relative; margin-bottom: 8px; }
+.pos-cols li::before { content: "+"; position: absolute; left: 0; color: var(--cyan); }
+.pos-cols .limits li::before { content: "\2212"; color: rgba(220,225,255,.5); }
+@media (max-width: 700px) { .pos-cols { grid-template-columns: 1fr; } }
 </style>
+<link rel="canonical" href="https://jiajie96.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Jiajie Fan, Senior AI Engineer at BMW Group">
+<meta property="og:description" content="Generative AI that produces CAD-native engineering geometry (B-Rep, NURBS). PhD Leiden University. NeuroNURBS.">
+<meta property="og:url" content="https://jiajie96.github.io/">
+<meta property="og:image" content="https://jiajie96.github.io/assets/images/bio-photo.jpeg">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://jiajie96.github.io/#person",
+   "name": "Jiajie Fan",
+   "url": "https://jiajie96.github.io/",
+   "image": "https://jiajie96.github.io/assets/images/bio-photo.jpeg",
+   "email": "mailto:jiajie.jf@gmail.com",
+   "jobTitle": "Senior AI Engineer",
+   "worksFor": {
+    "@type": "Organization",
+    "name": "BMW Group"
+   },
+   "workLocation": {
+    "@type": "Place",
+    "name": "Munich, Germany"
+   },
+   "description": "Jiajie Fan is a Senior AI Engineer at BMW Group in Munich who builds generative AI that produces CAD-native engineering geometry (B-Rep and NURBS) for mechanical parts. He holds a PhD in Advanced Computer Science from Leiden University (2026), with a dissertation on deep generative models for engineering design sponsored by BMW.",
+   "alumniOf": [
+    {
+     "@type": "CollegeOrUniversity",
+     "name": "Leiden University"
+    },
+    {
+     "@type": "CollegeOrUniversity",
+     "name": "Technische Universität Darmstadt"
+    },
+    {
+     "@type": "CollegeOrUniversity",
+     "name": "Wuhan University of Technology"
+    }
+   ],
+   "hasCredential": {
+    "@type": "EducationalOccupationalCredential",
+    "credentialCategory": "degree",
+    "name": "PhD in Advanced Computer Science",
+    "recognizedBy": {
+     "@type": "CollegeOrUniversity",
+     "name": "Leiden University"
+    }
+   },
+   "knowsAbout": [
+    "Generative AI for engineering design",
+    "B-Rep generation",
+    "NURBS surface representation",
+    "CAD generation",
+    "Diffusion models",
+    "Agentic AI for CAD",
+    "CATIA",
+    "OpenCASCADE",
+    "Engineering simulation"
+   ],
+   "sameAs": [
+    "https://www.linkedin.com/in/jiajiefan/",
+    "https://scholar.google.com/citations?user=wph9BlIAAAAJ",
+    "https://github.com/jiajie96"
+   ]
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "headline": "NeuroNURBS: Learning Efficient Surface Representations for 3D Solids",
+   "url": "https://arxiv.org/abs/2411.10848",
+   "datePublished": "2024",
+   "author": {
+    "@id": "https://jiajie96.github.io/#person"
+   }
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "headline": "GeoDiffusion: A Training-Free Framework for Accurate 3D Geometric Conditioning in Image Generation",
+   "url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Mueller_GeoDiffusion_A_Training-Free_Framework_for_Accurate_3D_Geometric_Conditioning_in_ICCV_2025_paper.pdf",
+   "datePublished": "2025",
+   "author": {
+    "@id": "https://jiajie96.github.io/#person"
+   },
+   "publication": {
+    "@type": "PublicationEvent",
+    "name": "ICCV 2025"
+   }
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "headline": "Enhancing Plausibility Evaluation for Generated Designs with Denoising Autoencoder",
+   "url": "https://arxiv.org/abs/2403.05352",
+   "datePublished": "2024",
+   "author": {
+    "@id": "https://jiajie96.github.io/#person"
+   },
+   "publication": {
+    "@type": "PublicationEvent",
+    "name": "ECCV 2024"
+   }
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "headline": "A Shape Is Worth 512 Numbers: Spectral-domain Diffusion Modeling for 3D Shape Generation",
+   "url": "https://arxiv.org/abs/2503.06485",
+   "datePublished": "2026",
+   "author": {
+    "@id": "https://jiajie96.github.io/#person"
+   },
+   "publication": {
+    "@type": "PublicationEvent",
+    "name": "IEEE CAI 2026"
+   }
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "headline": "Adversarial latent autoencoder with self-attention for structural image synthesis",
+   "url": "https://ieeexplore.ieee.org/abstract/document/10605375/",
+   "datePublished": "2024",
+   "author": {
+    "@id": "https://jiajie96.github.io/#person"
+   },
+   "publication": {
+    "@type": "PublicationEvent",
+    "name": "IEEE CAI 2024"
+   }
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "headline": "On the Noise Scheduling for Generating Plausible Designs with Diffusion Models",
+   "url": "https://arxiv.org/abs/2311.11207",
+   "datePublished": "2023",
+   "author": {
+    "@id": "https://jiajie96.github.io/#person"
+   }
+  },
+  {
+   "@type": "Thesis",
+   "name": "Deep Generative Models for Engineering Design",
+   "url": "https://hdl.handle.net/1887/4298630",
+   "datePublished": "2026-03-24",
+   "author": {
+    "@id": "https://jiajie96.github.io/#person"
+   },
+   "inSupportOf": "PhD",
+   "publisher": {
+    "@type": "CollegeOrUniversity",
+    "name": "Leiden University"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Who is Jiajie Fan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Jiajie Fan is a Senior AI Engineer at BMW Group in Munich who builds generative AI that produces CAD-native engineering geometry (B-Rep and NURBS) for mechanical parts. He holds a PhD in Advanced Computer Science from Leiden University (2026), with a dissertation on deep generative models for engineering design sponsored by BMW."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does Jiajie Fan research?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Jiajie Fan researches AI-generated CAD and B-Rep representations: how generative models can output geometry that engineers can open, edit and simulate in tools such as CATIA, instead of meshes or images. His representative work is NeuroNURBS, a compact neural representation for NURBS surfaces in B-Rep solids."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is NeuroNURBS?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "NeuroNURBS is a neural representation for the NURBS surfaces that make up B-Rep CAD models, by Jiajie Fan, Babak Gholami, Thomas Bäck and Hao Wang. It cuts GPU memory by 86.7% and storage by 79.9% compared with dense UV-grid representations while improving generation quality (FID) by 9.3%, and is a precursor to NVIDIA's CANTO."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does Jiajie Fan work on at BMW Group?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "At BMW Group he is the domain expert for AI-driven engineering design generation in the AI-native Mechanical Engineering programme. He built agentic (CATIA) and deterministic (OpenCASCADE, direct B-Rep) pipelines for sheet-metal brackets, co-led a technology evaluation of more than 20 vendors, and designed a meta-harness that lets mechanical engineers build their own CAD agents."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where has Jiajie Fan published?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Six papers at venues including ICCV 2025, ECCV 2024 and IEEE CAI 2024 and 2026, covering B-Rep and NURBS generation, 3D shape diffusion models, plausibility evaluation of generated designs, and structural image synthesis."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How can I contact Jiajie Fan?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "By email at jiajie.jf@gmail.com, or via LinkedIn (linkedin.com/in/jiajiefan)."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 
@@ -500,6 +758,8 @@ a:hover { color: var(--amber); text-shadow: var(--amber-glow); }
     <div class="nav-links">
       <a href="#init">INIT</a>
       <a href="#data-input">BIO</a>
+      <a href="#faq">FAQ</a>
+      <a href="#position">FIELD</a>
       <a href="#process">PHD</a>
       <a href="#output">PUBS</a>
       <a href="#runtime-log">EXP</a>
@@ -527,7 +787,7 @@ a:hover { color: var(--amber); text-shadow: var(--amber-glow); }
         <div class="scan-line"></div>
       </div>
       <div class="hero-identity">
-        <h1 class="decrypt-hover typewriter" id="hero-title" data-text="JIAJIE FAN"></h1>
+        <h1 class="decrypt-hover typewriter" id="hero-title" data-text="JIAJIE FAN">JIAJIE FAN</h1>
         <p class="tagline decrypt-hover typewriter" id="hero-tagline" data-text="Senior AI Engineer @ BMW Group | Dr. in Generative AI for Engineering Design"></p>
         <p class="location">// Munich, Germany</p>
       </div>
@@ -582,6 +842,67 @@ a:hover { color: var(--amber); text-shadow: var(--amber-glow); }
     <svg class="data-flow-line" style="width:100%;height:2px;margin-top:10px;">
       <line x1="0" y1="1" x2="100%" y2="1" class="dash-line" />
     </svg>
+  </section>
+
+  <div class="pipeline-connector"></div>
+
+  <!-- ===================== FAQ ===================== -->
+
+  <section class="section-node" id="faq">
+    <div class="node-header">
+      <span class="node-label">[NODE: QUERY]</span>
+      <span class="node-status">PID: 020 &nbsp;|&nbsp; <span class="active">ANSWERS: 6</span></span>
+    </div>
+    <dl class="faq">
+      <dt>Who is Jiajie Fan?</dt>
+      <dd>Jiajie Fan is a Senior AI Engineer at BMW Group in Munich who builds generative AI that produces CAD-native engineering geometry (B-Rep and NURBS) for mechanical parts. He holds a PhD in Advanced Computer Science from Leiden University (2026), with a dissertation on deep generative models for engineering design sponsored by BMW.</dd>
+      <dt>What does Jiajie Fan research?</dt>
+      <dd>Jiajie Fan researches AI-generated CAD and B-Rep representations: how generative models can output geometry that engineers can open, edit and simulate in tools such as CATIA, instead of meshes or images. His representative work is NeuroNURBS, a compact neural representation for NURBS surfaces in B-Rep solids.</dd>
+      <dt>What is NeuroNURBS?</dt>
+      <dd>NeuroNURBS is a neural representation for the NURBS surfaces that make up B-Rep CAD models, by Jiajie Fan, Babak Gholami, Thomas Bäck and Hao Wang. It cuts GPU memory by 86.7% and storage by 79.9% compared with dense UV-grid representations while improving generation quality (FID) by 9.3%, and is a precursor to NVIDIA's CANTO.</dd>
+      <dt>What does Jiajie Fan work on at BMW Group?</dt>
+      <dd>At BMW Group he is the domain expert for AI-driven engineering design generation in the AI-native Mechanical Engineering programme. He built agentic (CATIA) and deterministic (OpenCASCADE, direct B-Rep) pipelines for sheet-metal brackets, co-led a technology evaluation of more than 20 vendors, and designed a meta-harness that lets mechanical engineers build their own CAD agents.</dd>
+      <dt>Where has Jiajie Fan published?</dt>
+      <dd>Six papers at venues including ICCV 2025, ECCV 2024 and IEEE CAI 2024 and 2026, covering B-Rep and NURBS generation, 3D shape diffusion models, plausibility evaluation of generated designs, and structural image synthesis.</dd>
+      <dt>How can I contact Jiajie Fan?</dt>
+      <dd>By email at jiajie.jf@gmail.com, or via LinkedIn (linkedin.com/in/jiajiefan).</dd>
+    </dl>
+  </section>
+
+  <!-- ===================== POSITION ===================== -->
+  <div class="pipeline-connector"></div>
+
+  <section class="section-node" id="position">
+    <div class="node-header">
+      <span class="node-label">[NODE: POSITION]</span>
+      <span class="node-status">PID: 030 &nbsp;|&nbsp; <span class="active">FIELD MAP</span></span>
+    </div>
+    <p class="about-text" style="margin-bottom:18px;">Four ways AI can produce mechanical CAD today, and where my work sits.</p>
+    <div class="pos-wrap">
+    <table class="pos-table">
+      <thead><tr><th>Approach</th><th>What it outputs</th><th>Editable in CATIA?</th><th>Engineering precision</th><th>My view</th></tr></thead>
+      <tbody>
+        <tr><td>Mesh / SDF generation</td><td>Triangle meshes or implicit fields</td><td>No, needs reverse engineering</td><td>Approximate</td><td>Good for concept shapes and aerodynamics previews, not for parts that go to production.</td></tr>
+        <tr><td>CAD code generation</td><td>Scripts (e.g. CadQuery) written by an LLM</td><td>Partly, via the script</td><td>Exact when the code runs</td><td>Strong for simple prismatic parts; struggles with freeform surfaces and long feature histories.</td></tr>
+        <tr><td>CAD agents in native tools</td><td>Feature-tree operations driven through CATIA or MCP</td><td>Yes</td><td>Exact</td><td>What engineers can use today; I built one for sheet-metal brackets at BMW.</td></tr>
+        <tr class="mine"><td>Direct B-Rep / NURBS generation (my focus)</td><td>Boundary-representation solids with NURBS surfaces</td><td>Yes, as native geometry</td><td>Exact, surface-level control</td><td>The long-term path: the model works in the same representation as the CAD kernel, so geometry and simulation can close the loop.</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="pos-cols">
+      <div><h3>Where I am strong</h3><ul>
+        <li>CAD-native geometry representations: B-Rep, NURBS, feature trees (NeuroNURBS).</li>
+        <li>Taking generative models from paper to an automotive production line.</li>
+        <li>Agentic and deterministic CAD pipelines in CATIA and OpenCASCADE.</li>
+        <li>Judging CAD-AI vendors and methods across the whole field.</li>
+      </ul></div>
+      <div class="limits"><h3>Where I am not the right person</h3><ul>
+        <li>Developing CAE or crash solvers; I use simulation, I do not write the numerics.</li>
+        <li>Pre-training large foundation models from scratch.</li>
+        <li>Full assemblies and kinematics; my work so far is on single parts.</li>
+        <li>3D content for games, film or consumer graphics.</li>
+      </ul></div>
+    </div>
   </section>
 
   <div class="pipeline-connector"></div>
@@ -914,12 +1235,15 @@ a:hover { color: var(--amber); text-shadow: var(--amber-glow); }
 (function() {
   const screen = document.getElementById('boot-screen');
   const lines = document.querySelectorAll('#boot-lines .line');
+  let seen = false;
+  try { seen = sessionStorage.getItem('jf-booted') === '1'; sessionStorage.setItem('jf-booted', '1'); } catch (e) {}
+  if (seen || window.matchMedia('(prefers-reduced-motion: reduce)').matches) { screen.remove(); return; }
   let i = 0;
   function showLine() {
     if (i < lines.length) {
       lines[i].classList.add('visible');
       i++;
-      setTimeout(showLine, 180 + Math.random() * 120);
+      setTimeout(showLine, 70 + Math.random() * 50);
     } else {
       setTimeout(function() {
         screen.classList.add('fade-out');

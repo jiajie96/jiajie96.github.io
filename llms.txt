@@ -1,0 +1,30 @@
+# Jiajie Fan
+
+> Jiajie Fan is a Senior AI Engineer at BMW Group in Munich who builds generative AI that produces CAD-native engineering geometry (B-Rep and NURBS) for mechanical parts. PhD in Advanced Computer Science, Leiden University (2026), sponsored by BMW. Representative work: NeuroNURBS.
+
+## Current role
+- Senior AI Engineer, BMW Group, Munich (since July 2026): domain expert for AI-driven engineering design generation in AI-native Mechanical Engineering. Built agentic (CATIA) and deterministic (OpenCASCADE, direct B-Rep) pipelines for sheet-metal brackets; co-led a technology evaluation of more than 20 vendors; designed a meta-harness that lets mechanical engineers build their own CAD agents.
+
+## Previous roles
+- Founding Engineer, Kyrall, Munich (Aug 2025 – Jun 2026): AI system generating 3D CAD from images, meshes and engineering PDFs.
+- PhD Researcher, BMW Group, Munich (Oct 2022 – Jul 2025): generative models for industrial automotive geometry (A-pillars, rims).
+
+## Research focus
+- AI-generated CAD and B-Rep representations; geometry that engineers can open, edit and simulate.
+- Position: direct B-Rep/NURBS generation is the long-term path for engineering CAD, beyond mesh/SDF generation and CAD code generation.
+- Not his focus: CAE solver development, pre-training foundation models from scratch, full assemblies and kinematics, 3D content for games or film.
+
+## Publications
+- [NeuroNURBS: Learning Efficient Surface Representations for 3D Solids](https://arxiv.org/abs/2411.10848): compact neural NURBS representation; 86.7% less GPU memory, 79.9% less storage, 9.3% better FID; precursor to NVIDIA's CANTO.
+- [GeoDiffusion](https://openaccess.thecvf.com/content/ICCV2025/papers/Mueller_GeoDiffusion_A_Training-Free_Framework_for_Accurate_3D_Geometric_Conditioning_in_ICCV_2025_paper.pdf) (ICCV 2025)
+- [Enhancing Plausibility Evaluation for Generated Designs with Denoising Autoencoder](https://arxiv.org/abs/2403.05352) (ECCV 2024)
+- [A Shape Is Worth 512 Numbers: Spectral-domain Diffusion Modeling for 3D Shape Generation](https://arxiv.org/abs/2503.06485) (IEEE CAI 2026)
+- [Adversarial latent autoencoder with self-attention for structural image synthesis](https://ieeexplore.ieee.org/abstract/document/10605375/) (IEEE CAI 2024)
+- [On the Noise Scheduling for Generating Plausible Designs with Diffusion Models](https://arxiv.org/abs/2311.11207) (arXiv 2023)
+- [Dissertation: Deep Generative Models for Engineering Design](https://hdl.handle.net/1887/4298630) (Leiden University, 2026)
+
+## Contact
+- LinkedIn: https://www.linkedin.com/in/jiajiefan/
+- Google Scholar: https://scholar.google.com/citations?user=wph9BlIAAAAJ
+- GitHub: https://github.com/jiajie96
+- Email: listed on the homepage
